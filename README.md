@@ -1,4 +1,5 @@
 # Custom-Keyboard
-Building my custom keyboard
-start date 24/07/2026
-Building my first keyboard with the help of my friend, Sivasankar.
+Building my custom keyboard.
+Start date 25/07/2026.
+Building my first keyboard.
+Building a full 100% keyboard.
