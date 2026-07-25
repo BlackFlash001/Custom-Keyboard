@@ -1,7 +1,7 @@
 # Custom-Keyboard
 Building my custom keyboard.
 
-Start date 25/07/2026.
+Start Date: 25/07/2026.
 
 Building my first keyboard.
 
